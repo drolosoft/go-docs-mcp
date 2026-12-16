@@ -79,7 +79,7 @@ Install poppler, tesseract and pandoc separately (see
 
 ## 🐹 go install
 
-Needs Go 1.27.3 or later.
+Needs Go 1.27.5 or later.
 
 ```bash
 go install github.com/drolosoft/go-docs-mcp@latest

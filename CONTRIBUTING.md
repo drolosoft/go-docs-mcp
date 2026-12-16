@@ -2,7 +2,7 @@
 
 ## Build and run
 
-You need Go at the version in `go.mod` (1.27.3 or later).
+You need Go at the version in `go.mod` (1.27.5 or later).
 
 ```sh
 make build                        # ./go-docs-mcp

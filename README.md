@@ -5,7 +5,7 @@
 <h1 align="center">Go-Docs MCP</h1>
 
 <p align="center">
-  <a href="https://go.dev"><img src="https://img.shields.io/badge/Go-1.27.3+-00ADD8?style=flat&logo=go&logoColor=white" alt="Go"></a>
+  <a href="https://go.dev"><img src="https://img.shields.io/badge/Go-1.27.5+-00ADD8?style=flat&logo=go&logoColor=white" alt="Go"></a>
   <a href="https://glama.ai/mcp/servers/drolosoft/go-docs-mcp"><img src="https://glama.ai/mcp/servers/drolosoft/go-docs-mcp/badges/score.svg" alt="go-docs-mcp MCP server"></a>
   <a href="https://github.com/drolosoft/go-docs-mcp/releases"><img src="https://img.shields.io/github/v/release/drolosoft/go-docs-mcp" alt="GitHub Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
@@ -94,7 +94,7 @@ limits of a call are in **[doc/formats.md](doc/formats.md)**.
 brew install drolosoft/tap/go-docs-mcp   # macOS and Linux, brings poppler, tesseract and pandoc
 ```
 
-Or, with Go 1.27.3 or later, `go install github.com/drolosoft/go-docs-mcp@latest`
+Or, with Go 1.27.5 or later, `go install github.com/drolosoft/go-docs-mcp@latest`
 and install poppler (plus tesseract and pandoc if you need them) yourself.
 
 Two more ways, both listed in the official MCP Registry:
