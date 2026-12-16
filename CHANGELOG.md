@@ -6,7 +6,24 @@ uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-Tests, CI and documentation for the two MCP protocol eras, and one fix.
+## [v1.5.1] - 2026-12-16
+
+A security rebuild: the binaries, the bundle and the Docker image are built
+with Go 1.27.5. It also brings a newer mcp-go, one fix, and the tests and
+documentation for the two MCP protocol eras. Tools and settings are those of
+v1.5.0.
+
+### Security
+
+- Go 1.27.5 instead of 1.27.3. `govulncheck` reported five vulnerabilities
+  of the Go standard library in code the server can reach: GO-2026-6859,
+  GO-2026-7038, GO-2026-7049, GO-2026-7051 and GO-2026-7052. It reports none
+  now. Installing with `go install` needs Go 1.27.5 or later.
+
+### Changed
+
+- mcp-go 1.8.0 instead of 1.5.0. The answers on the wire are the same in
+  both protocol eras: `raw_wire_test.go` passes without a change.
 
 ### Added
 
@@ -214,7 +231,8 @@ changed its parameters; clients that worked with v1.2.0 keep working.
 Initial public releases: 12 tools over PDF, TXT, MD, CSV, DOCX and images,
 stdio transport, mtime cache, OCR fallback with tesseract.
 
-[Unreleased]: https://github.com/drolosoft/go-docs-mcp/compare/v1.5.0...HEAD
+[Unreleased]: https://github.com/drolosoft/go-docs-mcp/compare/v1.5.1...HEAD
+[v1.5.1]: https://github.com/drolosoft/go-docs-mcp/compare/v1.5.0...v1.5.1
 [v1.5.0]: https://github.com/drolosoft/go-docs-mcp/compare/v1.4.1...v1.5.0
 [v1.4.1]: https://github.com/drolosoft/go-docs-mcp/compare/v1.4.0...v1.4.1
 [v1.4.0]: https://github.com/drolosoft/go-docs-mcp/compare/v1.3.0...v1.4.0
